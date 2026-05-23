@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>ImmoPro ERP - Agence Immobilière</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #1e3a5f; }
+  </style>
+</head>
+<body>
+  <div id="app-root" style="min-height: 100vh;">
+    <!-- Le contenu Angular sera injecté ici -->
+  </div>
+</body>
+</html>
